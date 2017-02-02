@@ -9,6 +9,7 @@ Welcome to the FRC-2017 wiki!
 6. Simply run the code and click on "Deploy".<br>
 
 _Note:_<br>
+Before enabling, make sure the Xbox controller is plugged in. Do not plug in the joystick.<br>
 To run the climber code, make sure "Test" mode is selected before Enabling the robot.<br>
 To run the normal drive code, make sure "TeleOp" mode is selected.
 
