@@ -8,7 +8,7 @@ Welcome to the FRC-2017 wiki!
 5. Make sure the Driver Station is open and the robot is connected
 6. Simply run the code and click on "Deploy"
 
-_Note:<br>
+_Note:_<br>
 To run the climber code, make sure "Test" mode is selected before Enabling the robot.<br>
 To run the normal drive code, make sure "TeleOp" mode is selected.
 
